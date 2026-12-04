@@ -1,0 +1,52 @@
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[0;93m2026-12-04 09:51:32.879823201 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:51:32.879850151 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] HIT - template cache valid
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[0;93m2026-12-04 09:51:39.948851303 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:51:39.948885657 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:51:40.083059129 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:51:40.083103442 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:51:40.139831219 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:51:40.139860473 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:51:40.206650237 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:51:40.206865047 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[chunk 1] done by worker 1 in 186.2s (swapped=30 skipped=30)
+[chunk 0] done by worker 0 in 188.8s (swapped=30 skipped=30)
+[chunk 2] done by worker 3 in 195.9s (swapped=30 skipped=30)
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=4 threads=1 spin=0 affinity=0 chunk=30 | frames=90 swapped=90 skipped=90 | wall_s=211.6 worker_phase_s=205.4 mux_s=0.1 s_per_frame=2.351 | chunk_times={"1": 186.21845720500005, "0": 188.7664833890003, "2": 195.93215785400025} | worker_stats={"0": {"chunks": 1, "wait_s": 7.5, "compute_s": 188.8, "peak_rss_mb": 2167}, "2": {"chunks": 0, "wait_s": 195.9, "compute_s": 0.0, "peak_rss_mb": 2170}, "1": {"chunks": 1, "wait_s": 9.9, "compute_s": 186.2, "peak_rss_mb": 2164}, "3": {"chunks": 1, "wait_s": 0.0, "compute_s": 195.9, "peak_rss_mb": 2166}} sum_worker_peak_rss_mb=8667 | peak_rss_child_mb=2176 peak_rss_parent_mb=2176

@@ -30,7 +30,7 @@ Results are appended as [matrix] lines to bench_parallel_results.txt.
 Usage (CPU, e.g. 4-core Codespace):
     FF_REQUIRE_CUDA=0 python bench_parallel.py
 """
-import os, re, shutil, subprocess, sys, time
+import glob, os, re, shutil, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
@@ -93,6 +93,11 @@ def run_config(workers, threads, spin, affinity, tag):
            "--confirm-synthetic"]
     print(f"[matrix] RUN {tag} workers={workers} threads={threads} spin={spin} "
           f"affinity={affinity} -> {out}", flush=True)
+    # Anti-contamination: part files are named after the output, so a previous
+    # (interrupted) attempt with the same tag would make this run resume-skip
+    # every chunk and report a bogus near-zero wall time. Delete them first.
+    for stale in glob.glob(out.replace(".mp4", "_part*.mp4*")):
+        os.remove(stale)
     t0 = time.perf_counter()
     r = subprocess.run(cmd, env=env, capture_output=True, text=True)
     wall = time.perf_counter() - t0
@@ -106,6 +111,13 @@ def run_config(workers, threads, spin, affinity, tag):
             f.write(line + "\n")
         return None
     d = parse_run(r.stdout)
+    if "swapped=0" in r.stdout and "frames=90" in r.stdout:
+        line = (f"[matrix] workers={workers} threads={threads} spin={spin} affinity={affinity} "
+                f"run={tag} INVALID_NO_FRAMES_PROCESSED out={out}")
+        print(line, flush=True)
+        with open(RESULTS, "a") as f:
+            f.write(line + "\n")
+        return None
     line = (f"[matrix] workers={workers} threads={threads} spin={spin} affinity={affinity} "
             f"run={tag} wall_s={wall:.1f} s_per_frame={wall / FRAMES:.3f} "
             f"precompute_s={d['precompute_s']:.1f} cache_hit={d['cache_hit']} "

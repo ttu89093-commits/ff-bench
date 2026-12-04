@@ -1,0 +1,25 @@
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[0;93m2026-12-04 09:44:30.773757955 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:44:30.773782140 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] HIT - template cache valid
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[0;93m2026-12-04 09:44:36.937830218 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:44:36.937856457 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[chunk 0] done by worker 0 in 67.5s (swapped=30 skipped=30)
+[chunk 1] done by worker 0 in 66.8s (swapped=30 skipped=30)
+[chunk 2] done by worker 0 in 66.5s (swapped=30 skipped=30)
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=1 threads=4 spin=0 affinity=0 chunk=30 | frames=90 swapped=90 skipped=90 | wall_s=212.6 worker_phase_s=206.5 mux_s=0.1 s_per_frame=2.362 | chunk_times={"0": 67.46719049000012, "1": 66.75396523900054, "2": 66.48320283700014} | worker_stats={"0": {"chunks": 3, "wait_s": 0.0, "compute_s": 200.7, "peak_rss_mb": 2162}} sum_worker_peak_rss_mb=2162 | peak_rss_child_mb=2162 peak_rss_parent_mb=2159
