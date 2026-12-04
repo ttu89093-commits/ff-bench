@@ -1,0 +1,21 @@
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[disk] workspace usage: 1.6M	.
+[bench:cpu] inswapper threads=1: 3.8383s/run
+[bench:cpu] inswapper threads=2: 1.9911s/run
+[bench:cpu] inswapper threads=4: 1.9644s/run
+[gate] synthetic assets only - no real-person material involved
+[cache] HIT - template cache valid
+[chunk 0] done previously - resume skip
+[chunk 1] done previously - resume skip
+[chunk 2] done previously - resume skip
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[timing] identity=0.1s precompute=0s frames=0s mux=0.7s TOTAL=1s | faces swapped=0 skipped(non-target)=0
+[e2e:cpu] timings: {'identity_s': 0.1, 'precompute_s': 0.0, 'frames_loop_s': 0.0, 'mux_s': 0.7, 'total_s': 1.1}
+[disk] workspace usage: 1.6M	.
+BENCH DONE cpu

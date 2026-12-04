@@ -1,0 +1,52 @@
+[0;93m2026-12-04 07:05:46.763793170 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 07:05:46.763872869 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 07:05:50.427202785 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 07:05:50.427267846 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 07:08:08.185489622 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 07:08:08.185547971 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 07:09:20.641864582 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 07:09:20.641941505 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[disk] workspace usage: 1.1M	.
+[bench:cpu] inswapper threads=1: 3.8624s/run
+[bench:cpu] inswapper threads=2: 2.0005s/run
+[bench:cpu] inswapper threads=4: 1.9641s/run
+[gate] synthetic assets only - no real-person material involved
+[cache] HIT - template cache valid
+[chunk 0] frames 0-30 done
+[chunk 1] frames 30-60 done
+[chunk 2] frames 60-90 done
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[timing] identity=0.2s precompute=0s frames=198s mux=0.1s TOTAL=199s | faces swapped=90 skipped(non-target)=90
+[e2e:cpu] timings: {'identity_s': 0.2, 'precompute_s': 0.0, 'frames_loop_s': 198.2, 'mux_s': 0.1, 'total_s': 198.9}
+[disk] workspace usage: 1.6M	.
+BENCH DONE cpu
+	Command being timed: "python bench_all.py cpu"
+	User time (seconds): 1292.71
+	System time (seconds): 11.03
+	Percent of CPU this job got: 267%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:06.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3077972
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 399
+	Minor (reclaiming a frame) page faults: 4093449
+	Voluntary context switches: 6720
+	Involuntary context switches: 327350
+	Swaps: 0
+	File system inputs: 105920
+	File system outputs: 1136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
