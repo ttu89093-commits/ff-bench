@@ -1,0 +1,19 @@
+[matrix] workers=1 threads=4 spin=0 affinity=0 run=cold wall_s=377.9 s_per_frame=4.199 precompute_s=55.0 cache_hit=False frames_phase_s=202.3 mux_s=0.5 setup_identity_s=118.6 out=synth_par_1w4t_s0_a0_cold.mp4
+[matrix] workers=1 threads=4 spin=0 affinity=0 run=warm wall_s=197.9 s_per_frame=2.199 precompute_s=0.0 cache_hit=True frames_phase_s=191.9 mux_s=0.1 setup_identity_s=5.6 out=synth_par_1w4t_s0_a0_warm.mp4
+[matrix] workers=2 threads=2 spin=0 affinity=0 run=cold wall_s=253.6 s_per_frame=2.817 precompute_s=56.0 cache_hit=False frames_phase_s=191.1 mux_s=0.1 setup_identity_s=6.0 out=synth_par_2w2t_s0_a0_cold.mp4
+[matrix] workers=2 threads=2 spin=0 affinity=0 run=warm wall_s=196.6 s_per_frame=2.185 precompute_s=0.0 cache_hit=True frames_phase_s=190.6 mux_s=0.1 setup_identity_s=5.6 out=synth_par_2w2t_s0_a0_warm.mp4
+[matrix] workers=4 threads=1 spin=0 affinity=0 run=cold wall_s=306.6 s_per_frame=3.407 precompute_s=104.0 cache_hit=False frames_phase_s=196.7 mux_s=0.1 setup_identity_s=5.5 out=synth_par_4w1t_s0_a0_cold.mp4
+[matrix] workers=1 threads=4 spin=0 affinity=0 run=cold wall_s=184.1 s_per_frame=2.046 precompute_s=56.0 cache_hit=False frames_phase_s=0.0 mux_s=13.1 setup_identity_s=106.0 out=synth_par_1w4t_s0_a0_cold.mp4
+[matrix] workers=1 threads=4 spin=0 affinity=0 run=warm wall_s=6.2 s_per_frame=0.069 precompute_s=0.0 cache_hit=True frames_phase_s=0.0 mux_s=0.2 setup_identity_s=5.6 out=synth_par_1w4t_s0_a0_warm.mp4
+[matrix] workers=2 threads=2 spin=0 affinity=0 run=cold wall_s=63.2 s_per_frame=0.703 precompute_s=57.0 cache_hit=False frames_phase_s=0.0 mux_s=0.4 setup_identity_s=5.5 out=synth_par_2w2t_s0_a0_cold.mp4
+[matrix] workers=2 threads=2 spin=0 affinity=0 run=warm wall_s=6.1 s_per_frame=0.068 precompute_s=0.0 cache_hit=True frames_phase_s=0.0 mux_s=0.1 setup_identity_s=5.7 out=synth_par_2w2t_s0_a0_warm.mp4
+[matrix] workers=4 threads=1 spin=0 affinity=0 run=cold wall_s=111.4 s_per_frame=1.238 precompute_s=105.0 cache_hit=False frames_phase_s=0.0 mux_s=0.4 setup_identity_s=5.6 out=synth_par_4w1t_s0_a0_cold.mp4
+[matrix] workers=4 threads=1 spin=0 affinity=0 run=warm wall_s=202.2 s_per_frame=2.247 precompute_s=0.0 cache_hit=True frames_phase_s=195.7 mux_s=0.1 setup_identity_s=6.1 out=synth_par_4w1t_s0_a0_warm.mp4
+[matrix] workers=2 threads=2 spin=1 affinity=1 run=cold wall_s=319.7 s_per_frame=3.552 precompute_s=57.0 cache_hit=False frames_phase_s=256.7 mux_s=0.1 setup_identity_s=5.5 out=synth_par_2w2t_s1_a1_cold.mp4
+[matrix] workers=2 threads=2 spin=1 affinity=1 run=warm wall_s=258.8 s_per_frame=2.876 precompute_s=0.0 cache_hit=True frames_phase_s=252.4 mux_s=0.1 setup_identity_s=6.0 out=synth_par_2w2t_s1_a1_warm.mp4
+[matrix] summary workers=1 threads=4 spin=0 affinity=0 cores_used=4 core_hours_per_video=0.0069 videos_per_core_hour=145.04 warm_wall_s=6.2
+[matrix] summary workers=2 threads=2 spin=0 affinity=0 cores_used=4 core_hours_per_video=0.0068 videos_per_core_hour=147.42 warm_wall_s=6.1
+[matrix] summary workers=4 threads=1 spin=0 affinity=0 cores_used=4 core_hours_per_video=0.2247 videos_per_core_hour=4.45 warm_wall_s=202.2
+[matrix] summary workers=2 threads=2 spin=1 affinity=1 cores_used=4 core_hours_per_video=0.2876 videos_per_core_hour=3.48 warm_wall_s=258.8
+[matrix] workers=2 threads=2 spin=0 affinity=0 run=rep2 wall_s=201.0 s_per_frame=2.233 precompute_s=0.0 cache_hit=True frames_phase_s=194.6 mux_s=0.1 setup_identity_s=5.9 out=synth_par_2w2t_s0_a0_rep2.mp4
+[matrix] stability best workers=2 threads=2 spin=0 affinity=0: run1_warm_wall_s=6.1 run2_wall_s=201.0 delta_s=+194.9

@@ -1,0 +1,20 @@
+[0;93m2026-12-04 09:17:20.575337903 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 09:17:20.575370804 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[quality] still 0: frame 0 (parallel | sequential) -> quality_stills/still_0_f0000.jpg
+[quality] still 1: frame 30 (parallel | sequential) -> quality_stills/still_1_f0030.jpg
+[quality] still 2: frame 60 (parallel | sequential) -> quality_stills/still_2_f0060.jpg
+[quality] still 3: frame 89 (parallel | sequential) -> quality_stills/still_3_f0089.jpg
+[quality] frames compared: 90
+[quality] identity cosine parallel:   mean=0.6764 min=0.6612 (n=6)
+[quality] identity cosine sequential: mean=0.6764 min=0.6612 (n=6)
+[quality] identity mean delta: 0.0000 (PASS if <= 0.02)
+[quality] SSIM mean=1.0000 (PASS if >= 0.98) | PSNR mean=inf dB (PASS if >= 35)
+[quality] temporal stability: parallel=1.8384 sequential=1.8384 |diff|=0.0000
+[quality] VERDICT: PASS

@@ -1,0 +1,22 @@
+{
+ "video_sha256": "b5c5a34850812a244b6c30a6b973a4bbae7233e77f112123acabc946ddcfdcb1",
+ "pipeline": "v3.0",
+ "swapper": "inswapper_128",
+ "recognizer": "arcface_w600k_r50",
+ "detector": "yunet_2023mar",
+ "parser": "bisenet_resnet_34",
+ "regions": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  10,
+  11,
+  12,
+  13
+ ],
+ "template": "arcface_128",
+ "ref_time": 1.0
+}

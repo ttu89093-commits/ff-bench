@@ -1,0 +1,244 @@
+[matrix] machine nproc=4
+[matrix] RUN cold workers=1 threads=4 spin=0 affinity=0 -> synth_par_1w4t_s0_a0_cold.mp4
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] precomputed 90 frames in 56s
+[chunk 0] done previously - resume skip
+[chunk 1] done previously - resume skip
+[chunk 2] done previously - resume skip
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=1 threads=4 spin=0 affinity=0 chunk=30 | frames=90 swapped=0 skipped=0 | wall_s=175.1 worker_phase_s=0.0 mux_s=13.1 s_per_frame=1.945 | chunk_times={} | worker_stats={} sum_worker_peak_rss_mb=0 | peak_rss_child_mb=2164 peak_rss_parent_mb=2164
+[matrix] workers=1 threads=4 spin=0 affinity=0 run=cold wall_s=184.1 s_per_frame=2.046 precompute_s=56.0 cache_hit=False frames_phase_s=0.0 mux_s=13.1 setup_identity_s=106.0 out=synth_par_1w4t_s0_a0_cold.mp4
+[matrix] RUN warm workers=1 threads=4 spin=0 affinity=0 -> synth_par_1w4t_s0_a0_warm.mp4
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] HIT - template cache valid
+[chunk 0] done previously - resume skip
+[chunk 1] done previously - resume skip
+[chunk 2] done previously - resume skip
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=1 threads=4 spin=0 affinity=0 chunk=30 | frames=90 swapped=0 skipped=0 | wall_s=5.8 worker_phase_s=0.0 mux_s=0.2 s_per_frame=0.064 | chunk_times={} | worker_stats={} sum_worker_peak_rss_mb=0 | peak_rss_child_mb=2171 peak_rss_parent_mb=2171
+[matrix] workers=1 threads=4 spin=0 affinity=0 run=warm wall_s=6.2 s_per_frame=0.069 precompute_s=0.0 cache_hit=True frames_phase_s=0.0 mux_s=0.2 setup_identity_s=5.6 out=synth_par_1w4t_s0_a0_warm.mp4
+[matrix] RUN cold workers=2 threads=2 spin=0 affinity=0 -> synth_par_2w2t_s0_a0_cold.mp4
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] precomputed 90 frames in 57s
+[chunk 0] done previously - resume skip
+[chunk 1] done previously - resume skip
+[chunk 2] done previously - resume skip
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=2 threads=2 spin=0 affinity=0 chunk=30 | frames=90 swapped=0 skipped=0 | wall_s=62.9 worker_phase_s=0.0 mux_s=0.4 s_per_frame=0.699 | chunk_times={} | worker_stats={} sum_worker_peak_rss_mb=0 | peak_rss_child_mb=2161 peak_rss_parent_mb=2161
+[matrix] workers=2 threads=2 spin=0 affinity=0 run=cold wall_s=63.2 s_per_frame=0.703 precompute_s=57.0 cache_hit=False frames_phase_s=0.0 mux_s=0.4 setup_identity_s=5.5 out=synth_par_2w2t_s0_a0_cold.mp4
+[matrix] RUN warm workers=2 threads=2 spin=0 affinity=0 -> synth_par_2w2t_s0_a0_warm.mp4
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] HIT - template cache valid
+[chunk 0] done previously - resume skip
+[chunk 1] done previously - resume skip
+[chunk 2] done previously - resume skip
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=2 threads=2 spin=0 affinity=0 chunk=30 | frames=90 swapped=0 skipped=0 | wall_s=5.8 worker_phase_s=0.0 mux_s=0.1 s_per_frame=0.064 | chunk_times={} | worker_stats={} sum_worker_peak_rss_mb=0 | peak_rss_child_mb=2177 peak_rss_parent_mb=2177
+[matrix] workers=2 threads=2 spin=0 affinity=0 run=warm wall_s=6.1 s_per_frame=0.068 precompute_s=0.0 cache_hit=True frames_phase_s=0.0 mux_s=0.1 setup_identity_s=5.7 out=synth_par_2w2t_s0_a0_warm.mp4
+[matrix] RUN cold workers=4 threads=1 spin=0 affinity=0 -> synth_par_4w1t_s0_a0_cold.mp4
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] precomputed 90 frames in 105s
+[chunk 0] done previously - resume skip
+[chunk 1] done previously - resume skip
+[chunk 2] done previously - resume skip
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=4 threads=1 spin=0 affinity=0 chunk=30 | frames=90 swapped=0 skipped=0 | wall_s=111.0 worker_phase_s=0.0 mux_s=0.4 s_per_frame=1.234 | chunk_times={} | worker_stats={} sum_worker_peak_rss_mb=0 | peak_rss_child_mb=2158 peak_rss_parent_mb=2158
+[matrix] workers=4 threads=1 spin=0 affinity=0 run=cold wall_s=111.4 s_per_frame=1.238 precompute_s=105.0 cache_hit=False frames_phase_s=0.0 mux_s=0.4 setup_identity_s=5.6 out=synth_par_4w1t_s0_a0_cold.mp4
+[matrix] RUN warm workers=4 threads=1 spin=0 affinity=0 -> synth_par_4w1t_s0_a0_warm.mp4
+onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] HIT - template cache valid
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[chunk 2] done by worker 3 in 181.4s (swapped=30 skipped=30)
+[chunk 0] done by worker 2 in 183.6s (swapped=30 skipped=30)
+[chunk 1] done by worker 0 in 187.6s (swapped=30 skipped=30)
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=4 threads=1 spin=0 affinity=0 chunk=30 | frames=90 swapped=90 skipped=90 | wall_s=201.9 worker_phase_s=195.7 mux_s=0.1 s_per_frame=2.243 | chunk_times={"2": 181.4164028199998, "0": 183.5703220570001, "1": 187.59936546699987} | worker_stats={"1": {"chunks": 0, "wait_s": 187.0, "compute_s": 0.0, "peak_rss_mb": 2205}, "2": {"chunks": 1, "wait_s": 4.1, "compute_s": 183.6, "peak_rss_mb": 2165}, "0": {"chunks": 1, "wait_s": 0.0, "compute_s": 187.6, "peak_rss_mb": 2178}, "3": {"chunks": 1, "wait_s": 5.7, "compute_s": 181.4, "peak_rss_mb": 2167}} sum_worker_peak_rss_mb=8715 | peak_rss_child_mb=2205 peak_rss_parent_mb=2187
+[matrix] workers=4 threads=1 spin=0 affinity=0 run=warm wall_s=202.2 s_per_frame=2.247 precompute_s=0.0 cache_hit=True frames_phase_s=195.7 mux_s=0.1 setup_identity_s=6.1 out=synth_par_4w1t_s0_a0_warm.mp4
+[matrix] best spin=0 config: workers=2 threads=2 warm wall_s=6.1 - running spin=1 affinity=1 variant
+[matrix] RUN cold workers=2 threads=2 spin=1 affinity=1 -> synth_par_2w2t_s1_a1_cold.mp4
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] precomputed 90 frames in 57s
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[chunk 1] done by worker 1 in 129.2s (swapped=30 skipped=30)
+[chunk 0] done by worker 0 in 129.6s (swapped=30 skipped=30)
+[chunk 2] done by worker 1 in 121.6s (swapped=30 skipped=30)
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=2 threads=2 spin=1 affinity=1 chunk=30 | frames=90 swapped=90 skipped=90 | wall_s=319.3 worker_phase_s=256.7 mux_s=0.1 s_per_frame=3.548 | chunk_times={"1": 129.24380183200014, "0": 129.58237133700004, "2": 121.58736624300013} | worker_stats={"1": {"chunks": 2, "wait_s": 0.0, "compute_s": 250.8, "peak_rss_mb": 2168}, "0": {"chunks": 1, "wait_s": 121.3, "compute_s": 129.6, "peak_rss_mb": 2183}} sum_worker_peak_rss_mb=4351 | peak_rss_child_mb=2183 peak_rss_parent_mb=2174
+[matrix] workers=2 threads=2 spin=1 affinity=1 run=cold wall_s=319.7 s_per_frame=3.552 precompute_s=57.0 cache_hit=False frames_phase_s=256.7 mux_s=0.1 setup_identity_s=5.5 out=synth_par_2w2t_s1_a1_cold.mp4
+[matrix] RUN warm workers=2 threads=2 spin=1 affinity=1 -> synth_par_2w2t_s1_a1_warm.mp4
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] HIT - template cache valid
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[chunk 0] done by worker 1 in 125.3s (swapped=30 skipped=30)
+[chunk 1] done by worker 0 in 126.3s (swapped=30 skipped=30)
+[chunk 2] done by worker 1 in 121.3s (swapped=30 skipped=30)
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=2 threads=2 spin=1 affinity=1 chunk=30 | frames=90 swapped=90 skipped=90 | wall_s=258.5 worker_phase_s=252.4 mux_s=0.1 s_per_frame=2.872 | chunk_times={"0": 125.33169348199999, "1": 126.25811953700008, "2": 121.27195267399975} | worker_stats={"1": {"chunks": 2, "wait_s": 0.0, "compute_s": 246.6, "peak_rss_mb": 2178}, "0": {"chunks": 1, "wait_s": 120.3, "compute_s": 126.3, "peak_rss_mb": 2161}} sum_worker_peak_rss_mb=4339 | peak_rss_child_mb=2178 peak_rss_parent_mb=2164
+[matrix] workers=2 threads=2 spin=1 affinity=1 run=warm wall_s=258.8 s_per_frame=2.876 precompute_s=0.0 cache_hit=True frames_phase_s=252.4 mux_s=0.1 setup_identity_s=6.0 out=synth_par_2w2t_s1_a1_warm.mp4
+[matrix] --- efficiency (warm runs) ---
+[matrix] summary workers=1 threads=4 spin=0 affinity=0 cores_used=4 core_hours_per_video=0.0069 videos_per_core_hour=145.04 warm_wall_s=6.2
+[matrix] summary workers=2 threads=2 spin=0 affinity=0 cores_used=4 core_hours_per_video=0.0068 videos_per_core_hour=147.42 warm_wall_s=6.1
+[matrix] summary workers=4 threads=1 spin=0 affinity=0 cores_used=4 core_hours_per_video=0.2247 videos_per_core_hour=4.45 warm_wall_s=202.2
+[matrix] summary workers=2 threads=2 spin=1 affinity=1 cores_used=4 core_hours_per_video=0.2876 videos_per_core_hour=3.48 warm_wall_s=258.8
+[matrix] RUN rep2 workers=2 threads=2 spin=0 affinity=0 -> synth_par_2w2t_s0_a0_rep2.mp4
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] HIT - template cache valid
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[chunk 0] done by worker 1 in 123.2s (swapped=30 skipped=30)
+[chunk 1] done by worker 0 in 123.8s (swapped=30 skipped=30)
+[chunk 2] done by worker 1 in 65.5s (swapped=30 skipped=30)
+[validate] output ok: 90 frames, streams=['video'], duration=3.0s
+[par] workers=2 threads=2 spin=0 affinity=0 chunk=30 | frames=90 swapped=90 skipped=90 | wall_s=200.6 worker_phase_s=194.6 mux_s=0.1 s_per_frame=2.229 | chunk_times={"0": 123.15498096100009, "1": 123.80356603599967, "2": 65.48934446899966} | worker_stats={"0": {"chunks": 1, "wait_s": 64.6, "compute_s": 123.8, "peak_rss_mb": 2173}, "1": {"chunks": 2, "wait_s": 0.0, "compute_s": 188.6, "peak_rss_mb": 2171}} sum_worker_peak_rss_mb=4344 | peak_rss_child_mb=2173 peak_rss_parent_mb=2161
+[matrix] workers=2 threads=2 spin=0 affinity=0 run=rep2 wall_s=201.0 s_per_frame=2.233 precompute_s=0.0 cache_hit=True frames_phase_s=194.6 mux_s=0.1 setup_identity_s=5.9 out=synth_par_2w2t_s0_a0_rep2.mp4
+[matrix] stability best workers=2 threads=2 spin=0 affinity=0: run1_warm_wall_s=6.1 run2_wall_s=201.0 delta_s=+194.9
+[matrix] winner by videos-per-core-hour (subject to compare_quality PASS): workers=2 threads=2 spin=0 affinity=0 videos_per_core_hour=147.42
+[matrix] DONE - results in /workspaces/ff-bench/bench/bench_parallel_results.txt
+	Command being timed: "../.venv312/bin/python bench_parallel.py"
+	User time (seconds): 3142.77
+	System time (seconds): 89.34
+	Percent of CPU this job got: 238%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 22:33.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2258044
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1030
+	Minor (reclaiming a frame) page faults: 30070873
+	Voluntary context switches: 131632
+	Involuntary context switches: 965886
+	Swaps: 0
+	File system inputs: 1922256
+	File system outputs: 14176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
