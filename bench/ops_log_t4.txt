@@ -1,0 +1,24 @@
+[ops] intra_threads=4 runs=10 wall_per_run=2010.7 ms (total inference cross-check)
+[ops] summed node time per run: 2618.5 ms over 10 runs
+[ops] top 10 by op_name (aggregated over 10 runs):
+[ops]   Conv                       25285.5 ms total    2528.5 ms/run   96.6% of node time
+[ops]   Resize                       266.1 ms total      26.6 ms/run    1.0% of node time
+[ops]   Pad                          177.0 ms total      17.7 ms/run    0.7% of node time
+[ops]   ReorderInput                 104.1 ms total      10.4 ms/run    0.4% of node time
+[ops]   Mul                           73.2 ms total       7.3 ms/run    0.3% of node time
+[ops]   ReorderOutput                 70.3 ms total       7.0 ms/run    0.3% of node time
+[ops]   Add                           64.9 ms total       6.5 ms/run    0.2% of node time
+[ops]   ReduceMean                    36.8 ms total       3.7 ms/run    0.1% of node time
+[ops]   Sub                           32.4 ms total       3.2 ms/run    0.1% of node time
+[ops]   Gemm                          29.8 ms total       3.0 ms/run    0.1% of node time
+[ops] top 10 by node name (aggregated over 10 runs):
+[ops]   onnx::Conv_799_nchwc_kernel_time                2768.0 ms total     276.8 ms/run   10.6% of node time
+[ops]   onnx::Resize_791_nchwc_kernel_time              2739.0 ms total     273.9 ms/run   10.5% of node time
+[ops]   onnx::ReduceMean_375_nchwc_kernel_time          1411.2 ms total     141.1 ms/run    5.4% of node time
+[ops]   onnx::ReduceMean_537_nchwc_kernel_time          1404.9 ms total     140.5 ms/run    5.4% of node time
+[ops]   onnx::ReduceMean_483_nchwc_kernel_time          1401.4 ms total     140.1 ms/run    5.4% of node time
+[ops]   onnx::ReduceMean_645_nchwc_kernel_time          1401.3 ms total     140.1 ms/run    5.4% of node time
+[ops]   onnx::ReduceMean_429_nchwc_kernel_time          1400.8 ms total     140.1 ms/run    5.3% of node time
+[ops]   onnx::ReduceMean_159_nchwc_kernel_time          1400.0 ms total     140.0 ms/run    5.3% of node time
+[ops]   onnx::ReduceMean_753_nchwc_kernel_time          1399.3 ms total     139.9 ms/run    5.3% of node time
+[ops]   onnx::ReduceMean_321_nchwc_kernel_time          1384.6 ms total     138.5 ms/run    5.3% of node time

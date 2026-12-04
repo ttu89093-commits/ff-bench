@@ -1,0 +1,20 @@
+[diag] host: codespaces-183b23 python=3.12.3
+[diag] cpu model: AMD EPYC 7763 64-Core Processor
+[diag] cpus: online=4 threads/core=2 cores/socket=2 sockets=1
+[diag] caches: L1d=64 KiB (2 instances) L1i=64 KiB (2 instances) L2=1 MiB (2 instances) L3=32 MiB (1 instance)
+[diag] numa nodes: 1
+[diag] cgroup cpu.max: max 100000
+[diag] throttle during 20.3s load: nr_periods +0, nr_throttled +0, throttled_usec +0
+[diag] steal during load: 0.00% of total cpu time
+[diag] context switches during load: +2687096 (132361/s across all cpus)
+[diag] load workers ctxt switches: voluntary +0, involuntary +678253 (summed over 4 workers)
+[diag] bandwidth x1 proc: triad per-proc 25.71 GB/s, aggregate 25.71 GB/s | memcpy per-proc 14.89 GB/s, aggregate 14.89 GB/s
+[diag] bandwidth x4 proc: triad per-proc 15.71 GB/s, aggregate 62.86 GB/s | memcpy per-proc 5.78 GB/s, aggregate 23.13 GB/s
+[diag] ort threads: intra_op=1 -> os_threads=4
+[diag] ort threads: intra_op=2 -> os_threads=5
+[diag] ort threads: intra_op=4 -> os_threads=7
+[diag] cache counters: UNKNOWN (perf unavailable)
+[diag] ipc queue indices: 10 deliveries in 0.003s (0.3 ms each)
+[diag] ipc queue frames30: 10 deliveries in 4.090s (409.0 ms each, 82.9 MB per delivery, 203 MB/s effective)
+[diag] decode cost: 90 frames of synth_target.mp4 (fps=30) decoded in 0.034s (0.4 ms/frame, no processing)
+[diag] report written: /workspaces/ff-bench/bench/diag_report.txt

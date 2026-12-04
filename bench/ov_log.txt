@@ -1,0 +1,7 @@
+[0;93m2026-12-04 10:54:10.610520940 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 10:54:10.610550004 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[ov] openvino version: 2026.5.0-23836-f36b4c17f38-releases/2026/5
+[ov] threads=1: median 3810.6 ms/run (min 3783.3, max 3864.1) over 10 runs
+[ov] threads=2: median 1916.1 ms/run (min 1893.8, max 1993.2) over 10 runs
+[ov] threads=4: median 1916.2 ms/run (min 1894.7, max 1989.0) over 10 runs
+[ov] equivalence vs ORT (threads=2): max abs diff = 0.000036, mean abs diff = 0.000004, cosine = 1.000000
