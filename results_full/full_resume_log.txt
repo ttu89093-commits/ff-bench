@@ -1,0 +1,47 @@
+[gate] synthetic assets only - no real-person material involved
+[models] arcface_w600k_r50.onnx ok (cached, sha256 verified)
+[models] inswapper_128.onnx ok (cached, sha256 verified)
+[models] bisenet_resnet_34.onnx ok (cached, sha256 verified)
+[models] face_detection_yunet_2023mar.onnx ok (cached, sha256 verified)
+[session] arcface_w600k_r50.onnx active: ['CPUExecutionProvider']
+[0;93m2026-12-04 12:53:47.056621662 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'initializer'. It is not used by any node and should be removed from the model.[m
+[0;93m2026-12-04 12:53:47.056650616 [W:onnxruntime:, graph.cc:4285 CleanUnusedInitializersAndNodeArgs] Removing initializer 'buff2fs'. It is not used by any node and should be removed from the model.[m
+[session] inswapper_128.onnx active: ['CPUExecutionProvider']
+[session] bisenet_resnet_34.onnx active: ['CPUExecutionProvider']
+[cache] HIT - template cache valid
+[chunk 0] done previously - resume skip
+[chunk 1] done previously - resume skip
+[chunk 2] done previously - resume skip
+[chunk 3] done previously - resume skip
+[chunk 4] done previously - resume skip
+[chunk 5] done previously - resume skip
+[chunk 6] done previously - resume skip
+[chunk 7] done previously - resume skip
+[chunk 8] done previously - resume skip
+[chunk 9] done previously - resume skip
+[chunk 10] done previously - resume skip
+[chunk 11] done previously - resume skip
+[chunk 12] done previously - resume skip
+[chunk 13] done previously - resume skip
+[chunk 14] done previously - resume skip
+[chunk 15] done previously - resume skip
+[chunk 16] done previously - resume skip
+[chunk 17] done previously - resume skip
+[chunk 18] done previously - resume skip
+[chunk 19] done previously - resume skip
+[chunk 20] done previously - resume skip
+[chunk 21] done previously - resume skip
+[chunk 22] done previously - resume skip
+[chunk 23] done previously - resume skip
+[chunk 24] done previously - resume skip
+[chunk 25] done previously - resume skip
+[chunk 26] done previously - resume skip
+[chunk 27] done previously - resume skip
+[chunk 28] done previously - resume skip
+[chunk 29] done previously - resume skip
+[chunk 30] done previously - resume skip
+[chunk 31] done previously - resume skip
+[chunk 32] done previously - resume skip
+[chunk 33] done previously - resume skip
+[validate] output ok: 996 frames, streams=['video'], duration=33.2s
+[par] workers=1 threads=4 spin=0 affinity=0 chunk=30 | frames=996 swapped=0 skipped=0 | wall_s=9.3 worker_phase_s=0.0 mux_s=0.2 s_per_frame=0.009 | chunk_times={} | worker_stats={} sum_worker_peak_rss_mb=0 | peak_rss_child_mb=3890 peak_rss_parent_mb=3890
