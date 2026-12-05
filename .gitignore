@@ -1,3 +1,6 @@
-.venv-ov/
-.venv312/
+.venv*/
 __pycache__/
+*.pyc
+*.zip
+*.mp4
+.DS_Store
